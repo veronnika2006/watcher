@@ -37,7 +37,7 @@ def main(folder_arg):
         appeared = sorted(set(current) - set(previous))
         disappeared = sorted(set(previous) - set(current))
         if not appeared and not disappeared:
-            lines.append("Ничего не поменялось.")
+            lines.append("Ничего не изменилось.")
         else:
             if appeared:
                 lines.append("Появились: " + ", ".join(appeared))
